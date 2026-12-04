@@ -1,0 +1,5 @@
+# macOS
+.DS_store
+
+# Tailwind CLI
+bin/tailwindcss
