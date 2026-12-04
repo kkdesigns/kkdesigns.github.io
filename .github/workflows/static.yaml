@@ -33,13 +33,13 @@ jobs:
           curl -sLO https://github.com/tailwindlabs/tailwindcss/releases/latest/download/tailwindcss-linux-arm64
           chmod +x tailwindcss-linux-arm64
           mv tailwindcss-linux-arm64 tailwindcss
-      - name: Generate stylesheet with Tailwind
-        run: |
-          ./tailwindcss -i input.css -o src/tailwind.css
       - name: Copy files to distribution folder
         run: |
           mkdir dist
-          cp -r assets src dist/
+          cp -r assets src/* dist/
+      - name: Generate stylesheet with Tailwind
+        run: |
+          ./tailwindcss -i input.css -o dist/tailwind.css
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
