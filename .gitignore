@@ -1,5 +1,5 @@
 # macOS
 .DS_store
 
-# npm
-/node_modules/
+# Tailwind CLI
+bin/tailwindcss
